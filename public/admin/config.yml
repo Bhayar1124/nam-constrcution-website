@@ -1,0 +1,22 @@
+backend:
+  name: github
+  repo: Bhayar1124/nam-constrcution-website
+  branch: main
+
+publish_mode: editorial_workflow
+
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "blog"
+    label: "Tin tức & Dự án"
+    folder: "src/content/blog"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "Tiêu đề", name: "title", widget: "string" }
+      - { label: "Mô tả ngắn", name: "description", widget: "text" }
+      - { label: "Ngày đăng", name: "pubDate", widget: "datetime" }
+      - { label: "Ảnh đại diện", name: "heroImage", widget: "image", required: false }
+      - { label: "Nội dung chi tiết", name: "body", widget: "markdown" }
