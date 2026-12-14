@@ -1,9 +1,13 @@
 ---
-title: "5 Signs You Need to Call a Plumber"
-description: "Don't ignore these warning signs. Learn when a plumbing issue needs professional attention before it becomes a costly emergency."
-author: "Team"
+title: 5 Signs You Need to Call a Plumber
+description: Don't ignore these warning signs. Learn when a plumbing issue needs professional attention before it becomes a costly emergency.
+pubDate: 2026-12-14T14:57:00
+heroImage: ''
+author: Team
 date: 2026-02-15
-tags: ["tips", "plumbing"]
+tags:
+  - tips
+  - plumbing
 ---
 
 Some plumbing problems are easy to spot, but others sneak up on you. Here are five signs that it's time to call a professional.
